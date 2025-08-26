@@ -11,6 +11,11 @@ This repository contains the complete business plan and feasibility study for **
 - Break-even analysis
 - Business Model Canvas
 
+
+## 🎯 Key Insights
+- Target Audience: Tourists and travelers within the Arab region.
+- Unique Value Proposition: A user-friendly, Arabic-first platform consolidating travel planning, bookings, and cultural guidance.
+- Financial Outlook:Projected profitability with a clear 5-year growth strategy.
 ## 🌍 Vision
 To become the leading travel companion app in the Middle East, offering reliable, localized, and user-friendly travel services.
 
